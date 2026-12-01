@@ -1,0 +1,170 @@
+ 
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Fashionista's Closet Registration Form</title>
+ 
+    <style>
+        nav {
+            border-color: #2874a6;
+        }
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #eaf2f8;
+            margin: 0;
+            padding: 30px;
+        }
+ 
+        .container {
+            background-color: white;
+            width: 450px;
+            margin: auto;
+            padding: 25px;
+            border-radius: 12px;
+            box-shadow: 0 0 10px gray;
+        }
+ 
+        h1 {
+            text-align: center;
+            color: #2874a6;
+        }
+ 
+        label {
+            display: block;
+            margin-top: 15px;
+            font-weight: bold;
+        }
+ 
+        input[type="text"],
+        input[type="email"],
+        input[type="date"],
+        select,
+        textarea {
+            width: 100%;
+            padding: 9px;
+            margin-top: 5px;
+            border: 1px solid gray;
+            border-radius: 5px;
+            box-sizing: border-box;
+        }
+ 
+        .option {
+            margin-top: 8px;
+        }
+ 
+        .option label {
+            display: inline;
+            font-weight: normal;
+        }
+ 
+        textarea {
+            height: 80px;
+        }
+ 
+        button {
+            padding: 10px 20px;
+            margin-top: 20px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            color: white;
+        }
+ 
+        .submit {
+            background-color: #2874a6;
+        }
+ 
+        .reset {
+            background-color: #777;
+        }
+ 
+        button:hover {
+            opacity: 0.8;
+        }
+    </style>
+</head>
+ 
+<body>
+ 
+    <div class="container">
+ 
+        <h1>Fashionista's Closet Registration Form</h1>
+ 
+        <header>
+            <nav>
+                <a href="Mini_projectICT.html">Home</a>
+                <a href="products.html">Products</a>
+                <a href="AboutUs.html">About Us</a>
+                <a href="login.html">Log in</a>
+            </nav>
+        </header>
+ 
+        <form>
+ 
+            <label for="fullname">Full Name:</label>
+            <input type="text" id="fullname" name="fullname"
+                   placeholder="Enter your full name" required>
+ 
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email"
+                   placeholder="Enter your email" required>
+ 
+            <label>Gender:</label>
+ 
+            <div class="option">
+                <input type="radio" id="male" name="gender" value="Male">
+                <label for="male">Male</label>
+ 
+                <input type="radio" id="female" name="gender" value="Female">
+                <label for="female">Female</label>
+            </div>
+ 
+            <label for="dob">Date of Birth:</label>
+            <input type="date" id="dob" name="dob">
+ 
+            <label for="subject">Favourite Fashion Style:</label>
+            <select id="subject" name="subject">
+                <option value="">Select a Fashion Style</option>
+                <option value="Y2K">Y2K</option>
+                <option value="Croquette">Croquette</option>
+                <option value="Downtown">Downtown</option>
+                <option value="Goth">Goth</option>
+                <option value="Cutecore">Cutecore</option>
+                <option value="Jrai Kai">Jrai Kai</option>
+            </select>
+ 
+            <label>Type of clothing:</label>
+ 
+            <div class="option">
+                <input type="checkbox" id="reading" name="hobbies" value="Reading">
+                <label for="Dresses">Dresses</label>
+            </div>
+ 
+            <div class="option">
+                <input type="checkbox" id="sports" name="hobbies" value="Sports">
+                <label for="Normal Wear">Normal Wear</label>
+            </div>
+ 
+            <div class="option">
+                <input type="checkbox" id="music" name="hobbies" value="Music">
+                <label for="Acessories">Acessories</label>
+            </div>
+ 
+            <div class="option">
+                <input type="checkbox" id="drawing" name="hobbies" value="Drawing">
+                <label for="Shoes">Shoes</label>
+            </div>
+ 
+            <label for="comments">Additional Comments:</label>
+            <textarea id="comments" name="comments"
+                      placeholder="Write your comments here..."></textarea>
+ 
+            <button type="submit" class="submit">Submit</button>
+            <button type="reset" class="reset">Reset</button>
+ 
+        </form>
+ 
+    </div>
+ 
+</body>
+</html>
